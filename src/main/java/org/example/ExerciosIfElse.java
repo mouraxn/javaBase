@@ -1,12 +1,16 @@
 package org.example;
 
+import java.sql.SQLOutput;
+
 public class ExerciosIfElse {
     public static void main (String[] args){
 
-        int idade = 30;
+        int nota  = 7 ;
 
-        if ( idade < 30 ){
-            System.out.println("");
+        if ( nota >= 7 ){
+            System.out.println("aprovado.");
+        }else{
+            System.out.println("nao aprovado.");
         }
 
     }
